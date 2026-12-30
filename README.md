@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Jawkhlan</h1>
 
-<h3 align="center">Computer Science Student | Developer</h3>
+<h3 align="center">Computer Science, programming, Developer</h3>
 
 <p align="center">
   <a href="https://github.com/VengeanceGithub">
@@ -35,7 +35,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?color=F75C7E&size=24&center=true&vCenter=true&width=600&lines=4th+Year+CS+Student;Godot+Game+Developer;Java+Backend+Developer;Building+Cool+Stuff" />
 </p>
-- 🎓 4th Year Computer Science Student  
+- 🎓 Computer Science
 - 🎮 Learning Godot Game Development  
 - 🎸 Learning Electric Guitar  
 
