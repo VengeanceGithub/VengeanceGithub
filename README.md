@@ -33,7 +33,7 @@
 
 ## 👨‍💻 About Me
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=F75C7E&size=24&center=true&vCenter=true&width=600&lines=4th+Year+CS+Student;Godot+Game+Developer;Java+Backend+Developer;Building+Cool+Stuff" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=F75C7E&size=24&center=true&vCenter=true&width=600&lines=Godot+Game+Developer;Java+Backend+Developer;Building+Cool+Stuff" />
 </p>
 - 🎓 Computer Science
 - 🎮 Learning Godot Game Development  
