@@ -58,6 +58,8 @@
 ## 🚀 Projects
 
 ### Godot projects 
+
+itch.io: (https://gamerjakka.itch.io/)  
 - game inspired by jump king
 - horse run
 - infinite run
